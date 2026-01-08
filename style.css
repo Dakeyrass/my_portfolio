@@ -1,0 +1,429 @@
+*{
+	color:white;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html{
+	font-size: 62.5%;
+}
+body{
+	background-color: black;
+}
+.container{
+	padding:10%;
+	padding-bottom: 0 !important;
+}
+
+/* FONTS */
+@font-face{
+  font-family: "Gill Sans Bold";
+  src: url("fonts/junegull.ttf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face{
+	font-family: "Minecraft";
+	src: url("fonts/Minecraft.woff2");
+	font-weight: 400;
+	font-style: normal;
+}
+@font-face{
+	font-family:"Light Regular";
+	src: url("fonts/ITC-Eras-Light-Regular.woff2");
+	font-weight: 400;
+	font-style: normal;
+}
+h2{
+	font-family: "Minecraft", sans-serif;
+	color: white;
+ }
+.gill_sans{
+	font-family: "Gill Sans Bold", sans-serif; 
+}
+.light-regular{
+	font-family: "Light Regular", sans-serif;
+}
+p{
+	color: white;
+	font-family: "Light Regular", sans-serif;
+}
+
+
+/* PARTIE 1 */
+h1{
+  font-size: 5rem;
+  color: white;
+  padding-top: 20% !important;
+}
+#nom{
+	color: #51E3DE !important;
+	font-size: 6rem;
+}
+.courbes{
+	position:absolute;
+	z-index: -9;
+	width: 100%;
+}
+h2{
+	padding-left: 15px;
+	padding-right:15px;
+	padding-top:20px;
+	text-align: center;
+	font-size: 1.5rem;
+}
+@media screen and (min-width:780px) and (max-width:980px){
+	h1{
+		padding-top: 15% !important;
+		font-size: 11rem;
+	}
+	#nom{
+		font-size: 12rem;
+	}
+	h2{
+		padding-top:120px;
+		font-size: 2.7rem;
+	}
+}
+@media screen and (min-width:980px){
+	h1{
+		padding-top: 15% !important;
+		font-size: 14rem;
+	}
+	#nom{
+		font-size: 16rem;
+	}
+	h2{
+		padding-top:120px;
+		font-size: 2.7rem;
+	}
+}
+
+
+/* PARTIE 2 */
+#presentation{
+	text-align: justify;
+	font-size: 16px;
+}
+#courbes2{
+	right:0;
+	width:150%;
+}
+h3{
+	color:white;
+	font-size: 3.5rem;
+	padding-top: 25px;
+	padding-bottom:25px;
+}
+.bloc h4{
+	color:white;
+	font-size:3rem;
+	padding: 15px;
+	text-align: left;
+}
+.holographic-container:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px #EA32EF;
+}
+.bloc{
+	border:1px solid white;
+	background-color: rgba(0, 0, 0, 0.5);
+	backdrop-filter: blur(2px);
+	border-radius: 25px;
+
+	padding:15px;
+	display: flex;
+	flex-direction: column;	
+}
+#first-bloc{
+	margin-bottom: 25px;
+}
+.bloc div {
+	display: flex;
+	flex-direction: row !important;
+	justify-content: space-around;
+}
+.logo{
+	width: 20%;
+	object-fit: contain;
+	flex: 1;
+	padding: 5px;
+}
+#css{
+	width:10% !important;
+}
+@media screen and (min-width:780px) and (max-width:980px){
+	#presentation{
+		font-size: 24px;
+		padding-bottom: 20px;
+	}
+	#container-bloc{
+		display:flex;
+		flex-direction: row;
+		gap: 30px;
+	}
+	.bloc{
+		flex:1;
+	}
+	#first-bloc{
+	margin-bottom: 0;
+	}
+	#skills h3{
+		padding-top: 100px;
+	}
+}
+@media screen and (min-width:980px){
+	#presentation{
+		font-size: 24px;
+		padding-bottom: 20px;
+	}
+	#container-bloc{
+		display:flex;
+		flex-direction: row;
+		gap: 30px;
+	}
+	.bloc{
+		flex:1;
+	}
+	#first-bloc{
+	margin-bottom: 0;
+	}
+	#skills h3{
+		padding-top: 100px;
+	}
+}
+
+
+/*PARTIE 3 TIMELINE*/
+.timeline-article{
+    display: flex;
+    gap: 30px;
+    margin-bottom: 40px;
+}
+.timeline-article h4{
+	font-family: "Gill Sans Bold", sans-serif; 
+}
+.timeline-date{
+    position: relative;
+    width: 80px;
+    flex-shrink: 0;
+}
+.date{
+	color: black;
+    background-color: #51E3DE;
+    border-radius: 50px;
+    padding: 8px 16px;
+    text-align: center;
+    font-weight: bold;
+}
+.timeline-line{ /*se base sur le parent timeline-date*/
+    position: absolute;
+    left: 50%; /*milieu gauche du parent*/
+    transform: translateX(-50%); /* le centre sur sa propre width */
+    width: 2px;
+    height: calc(100% + 40px);
+    background: #51E3DE;
+}
+.timeline-item:last-child .timeline-line{
+    display: none;
+}
+.timeline-content{
+    
+	border:1px solid white;
+	background-color: rgba(0, 0, 0, 0.5);
+	backdrop-filter: blur(2px);
+	border-radius: 25px;
+
+	padding: 15px;
+}
+.timeline-content p{
+	text-align: justify;
+	padding-top: 7px;
+}
+#courbes3{
+	right:0;
+	width:150%;
+	padding-top: 90px;
+}
+@media screen and (min-width:780px) and (max-width:980px){
+	#courbes3{
+		display:none;
+	}
+	.date{
+		font-size: 20px;
+	}
+	.timeline-content{
+		font-size: 20px;
+		padding: 30px;
+		margin-bottom: 40px;
+	}
+	#timeline h3{
+		padding-top: 100px;
+	}
+}
+@media screen and (min-width:980px){
+	#courbes3{
+		display:none;
+	}
+	.date{
+		font-size: 20px;
+	}
+	.timeline-content{
+		font-size: 20px;
+		padding: 30px;
+		margin-bottom: 40px;
+	}
+	#timeline h3{
+		padding-top: 100px;
+	}
+}
+
+
+/*PARTIE 4 MY PROJECTS*/
+#container-project{
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+.project:hover{
+	transform: scale(1.05);
+  box-shadow: 0 0 10px white;
+}
+.project {
+    border: 1px solid white;
+    background-color: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(2px);
+    border-radius: 25px;
+
+    padding: 15px;
+    margin-bottom: 15px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+    max-width: 600px;
+}
+.screenshot {
+    width: 100%;
+    border-radius: 25px;
+}
+.project p{
+    text-align: justify;
+}
+.project a{
+    display: flex;
+    justify-content: center;
+	text-decoration: none;
+}
+.github{
+    font-size: 32px;
+}
+.icone:hover{
+    transform: scale(1.1);
+}
+@media screen and (min-width:780px) and (max-width:980px){
+	#container-project{
+	display: flex;
+	flex-direction: row;
+	align-items: stretch;
+	gap: 35px;
+	}
+	.project{
+		flex:1;
+	}
+	.project p{
+    	font-size: 20px;
+	}
+}
+@media screen and (min-width: 980px){
+	#container-project{
+	display: flex;
+	flex-direction: row;
+	align-items: stretch;
+	gap: 35px;
+	}
+	.project{
+		flex:1;
+	}
+	.project p{
+    	font-size: 20px;
+	}
+}
+#second-p{
+	padding-top:45px;
+}
+
+/*CARROUSSEL*/
+.bx-wrapper, .bx-viewport{ /*recuperables dans le f12: atteint le bx slider*/
+	box-shadow: none;
+	border: none;
+	margin-bottom: 0 !important;
+	background: transparent !important;
+}
+.bx-pager.bx-default-pager{ /*enlève les deux petits points*/
+	display: none;
+}
+.bx-wrapper .bx-next{
+	background: url(img/fleche-droite.png) !important;
+	background-size: cover !important;
+    background-position: center !important;
+}
+.bx-wrapper .bx-prev{
+	background: url(img/fleche-gauche.png) !important;
+	background-size: cover !important;
+    background-position: center !important;
+}
+.slider img {
+    width: 100%;
+    height: auto;     
+    display: block;   
+}
+@media screen and (min-width:980px){
+}
+
+
+/*FOOTER*/
+#line{
+	margin-left: 20% !important;
+	margin-top: 40px !important;
+	margin-bottom: 40px !important;
+	width: 60%;
+    height: 3px;
+    background-color: white;
+    margin: 5px;
+    border-radius: 3px;
+}
+.icone{
+	color: white;
+	font-size: 2rem;
+}
+footer ul{
+	display:flex;
+	flex-direction:row;
+	justify-content: center;
+	gap: 10px;
+	
+	text-decoration: none;
+	list-style: none;
+
+	padding-bottom: 40px;
+}
+@media screen and (min-width:780px) and (max-width:980px){
+	.icone{
+		font-size: 4rem;
+		padding: 20px 0 40px 0;
+	}
+	#line{
+		margin-top: 70px !important;
+	}
+}
+@media screen and (min-width:980px){
+		.icone{
+		font-size: 4rem;
+		padding: 20px 0 40px 0;
+	}
+	#line{
+		margin-top: 70px !important;
+	}
+}
